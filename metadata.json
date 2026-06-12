@@ -1,0 +1,10 @@
+{
+  "name": "Vic AI",
+  "description": "An AI-powered real-time interview copilot and automated teleprompter that listens to your interviews, transcribes questions instantly, counts filler words, tracks speech pacing, and suggests technical talking points.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

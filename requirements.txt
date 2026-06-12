@@ -1,0 +1,10 @@
+# Python Equivalent Requirements Map (For auxiliary ML pipelines)
+google-genai>=0.2.0
+langchain>=0.1.0
+fastapi>=0.110.0
+uvicorn>=0.28.0
+pydantic>=2.6.0
+python-dotenv>=1.0.1
+sounddevice>=0.4.6
+numpy>=1.26.0
+importlib-metadata>=7.0.0
